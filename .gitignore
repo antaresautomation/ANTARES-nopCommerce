@@ -212,3 +212,6 @@ src/Tests/Nop.Tests/Connections.resx
 /release/
 
 /temp/*
+# Configuración local de herramientas (tiene credenciales)
+.mcp.json
+client_secret*.json
